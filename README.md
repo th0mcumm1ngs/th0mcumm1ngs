@@ -25,13 +25,13 @@ Currently focusing on my degree. Open to summer internship and work placement pr
 
 <p align="center">
   <a href="mailto:thom-cummings@outlook.com">
-    <img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+    <img src="https://img.shields.io/badge/Email-Me-D14836?logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/th0mcumm1ngs/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin" alt="LinkedIn">
   </a>
   <a href="https://www.instagram.com/finalfinal2.jpg">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram" alt="Instagram">
   </a>
 </p>
 
